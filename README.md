@@ -1,10 +1,16 @@
 # atlas-040-lkjb-plugins
 
-Classic pack: Luftikus EQ, PitchedDelay, ReFine, SuperSpread
+**Air shelf** · Add broad low-end weight and high-frequency air.
+
+![Atlas 040 Air shelf CLAP editor with Low-boost, Mid-dip, Air and Blend controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [lkjbdsp/lkjb-plugins](https://github.com/lkjbdsp/lkjb-plugins) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Classic pack: Luftikus EQ, PitchedDelay, ReFine, SuperSpread
 
 ## Download (Linux & macOS CLAP)
 

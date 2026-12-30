@@ -1,6 +1,6 @@
 [package]
 name = "atlas-040-lkjb-plugins"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Classic pack: Luftikus EQ, PitchedDelay, ReFine, SuperSpread"
